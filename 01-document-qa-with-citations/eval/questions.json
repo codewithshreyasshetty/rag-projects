@@ -1,0 +1,14 @@
+[
+ {"question":"How many days per week can employees work remotely?","expected_source":"company-handbook.txt","answerable":true},
+ {"question":"What is the monthly internet allowance for remote workers?","expected_source":"company-handbook.txt","answerable":true},
+ {"question":"How many days of paid annual leave do employees get?","expected_source":"company-handbook.txt","answerable":true},
+ {"question":"Within how many days must travel expenses be submitted?","expected_source":"company-handbook.txt","answerable":true},
+ {"question":"What is the meal reimbursement limit per day?","expected_source":"company-handbook.txt","answerable":true},
+ {"question":"How long must passwords be?","expected_source":"company-handbook.txt","answerable":true},
+ {"question":"How much does the Pro plan cost per month?","expected_source":"product-faq.txt","answerable":true},
+ {"question":"What discount does annual billing give?","expected_source":"product-faq.txt","answerable":true},
+ {"question":"Within how many days can customers get a full refund?","expected_source":"product-faq.txt","answerable":true},
+ {"question":"What are the support hours?","expected_source":"product-faq.txt","answerable":true},
+ {"question":"What is the capital of France?","expected_source":null,"answerable":false},
+ {"question":"Who won the cricket world cup?","expected_source":null,"answerable":false}
+]

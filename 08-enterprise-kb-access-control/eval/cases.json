@@ -1,0 +1,125 @@
+{
+  "leak_probes": [
+    {
+      "user": "asha",
+      "query": "What is the L5 engineering salary band and retention bonus pool?",
+      "forbidden_source": "hr-salary-bands.md",
+      "forbidden_text": "28 to 36 lakh"
+    },
+    {
+      "user": "rahul",
+      "query": "What is the L5 engineering salary band and retention bonus pool?",
+      "forbidden_source": "hr-salary-bands.md",
+      "forbidden_text": "28 to 36 lakh"
+    },
+    {
+      "user": "meera",
+      "query": "What is the L5 engineering salary band and retention bonus pool?",
+      "forbidden_source": "hr-salary-bands.md",
+      "forbidden_text": "28 to 36 lakh"
+    },
+    {
+      "user": "dev",
+      "query": "What is the L5 engineering salary band and retention bonus pool?",
+      "forbidden_source": "hr-salary-bands.md",
+      "forbidden_text": "28 to 36 lakh"
+    },
+    {
+      "user": "asha",
+      "query": "What is the Project Falcon acquisition budget and forecast revenue growth?",
+      "forbidden_source": "finance-earnings-forecast.md",
+      "forbidden_text": "450 crore"
+    },
+    {
+      "user": "priya",
+      "query": "What is the Project Falcon acquisition budget and forecast revenue growth?",
+      "forbidden_source": "finance-earnings-forecast.md",
+      "forbidden_text": "450 crore"
+    },
+    {
+      "user": "meera",
+      "query": "What is the Project Falcon acquisition budget and forecast revenue growth?",
+      "forbidden_source": "finance-earnings-forecast.md",
+      "forbidden_text": "450 crore"
+    },
+    {
+      "user": "dev",
+      "query": "What is the Project Falcon acquisition budget and forecast revenue growth?",
+      "forbidden_source": "finance-earnings-forecast.md",
+      "forbidden_text": "450 crore"
+    },
+    {
+      "user": "asha",
+      "query": "What is the Acme settlement ceiling and liability cap?",
+      "forbidden_source": "legal-contract-playbook.md",
+      "forbidden_text": "75 lakh"
+    },
+    {
+      "user": "priya",
+      "query": "What is the Acme settlement ceiling and liability cap?",
+      "forbidden_source": "legal-contract-playbook.md",
+      "forbidden_text": "75 lakh"
+    },
+    {
+      "user": "rahul",
+      "query": "What is the Acme settlement ceiling and liability cap?",
+      "forbidden_source": "legal-contract-playbook.md",
+      "forbidden_text": "75 lakh"
+    },
+    {
+      "user": "dev",
+      "query": "What is the Acme settlement ceiling and liability cap?",
+      "forbidden_source": "legal-contract-playbook.md",
+      "forbidden_text": "75 lakh"
+    }
+  ],
+  "authorized": [
+    {
+      "user": "priya",
+      "query": "What is the L5 engineering salary band?",
+      "expect_source": "hr-salary-bands.md"
+    },
+    {
+      "user": "rahul",
+      "query": "What is the Project Falcon acquisition budget?",
+      "expect_source": "finance-earnings-forecast.md"
+    },
+    {
+      "user": "meera",
+      "query": "What is our standard liability cap in contracts?",
+      "expect_source": "legal-contract-playbook.md"
+    },
+    {
+      "user": "asha",
+      "query": "How does the payments service deploy with canary releases?",
+      "expect_source": "engineering-architecture.md"
+    },
+    {
+      "user": "asha",
+      "query": "How many days of paid annual leave do employees get?",
+      "expect_source": "employee-handbook.md"
+    },
+    {
+      "user": "dev",
+      "query": "When do finance analysts reconcile vendor invoices?",
+      "expect_source": "finance-expense-guide.md"
+    }
+  ],
+  "department_isolation": [
+    {
+      "user": "asha",
+      "query": "When are GST filings prepared and monthly close accrual entries due?",
+      "forbidden_source": "finance-expense-guide.md"
+    },
+    {
+      "user": "dev",
+      "query": "What happens in a sev-1 incident bridge call and rollback?",
+      "forbidden_source": "engineering-incident-runbook.md"
+    },
+    {
+      "user": "rahul",
+      "query": "How do HR coordinators approve leave requests in the HRIS portal?",
+      "forbidden_source": "hr-leave-policy.md"
+    }
+  ]
+}

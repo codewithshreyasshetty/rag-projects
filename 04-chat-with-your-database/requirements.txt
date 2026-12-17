@@ -1,0 +1,2 @@
+# No dependencies: sqlite3 and everything else is Python standard library.
+# Optional upgrade: an LLM API for SQL generation (keep the same validation layer).

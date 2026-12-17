@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<title>RAG Evaluation Dashboard</title><style>
+body{font-family:system-ui,sans-serif;margin:2rem;color:#111}
+table{border-collapse:collapse;width:100%}th,td{border:1px solid #ccc;padding:.5rem;text-align:left}
+.bar{background:#eee;height:8px;width:110px}.bar div{background:#2563eb;height:8px}
+.pass{color:#15803d;font-weight:700}.fail{color:#b91c1c;font-weight:700}
+</style></head><body><h1>RAG Evaluation Dashboard</h1>
+<p>3 stored run(s). Metrics: hit rate@k, recall@k, MRR, faithfulness, relevance.</p>
+<table><tr><th>Run</th><th>hit_rate</th><th>recall_at_k</th><th>mrr</th><th>faithfulness</th><th>relevance</th></tr><tr><td><b>baseline-k4</b> <span class='pass'>GATE PASS</span><br><small>2026-12-17 19:10:33 · chunk_size=600, k=4, min_score=0.08</small></td><td><div class='bar'><div style='width:100%'></div></div>1.000</td><td><div class='bar'><div style='width:96%'></div></div>0.958</td><td><div class='bar'><div style='width:100%'></div></div>1.000</td><td><div class='bar'><div style='width:100%'></div></div>1.000</td><td><div class='bar'><div style='width:92%'></div></div>0.917</td></tr>
+<tr><td><b>small-chunks</b> <span class='pass'>GATE PASS</span><br><small>2026-12-17 19:10:33 · chunk_size=250, k=4, min_score=0.08</small></td><td><div class='bar'><div style='width:100%'></div></div>1.000</td><td><div class='bar'><div style='width:93%'></div></div>0.931</td><td><div class='bar'><div style='width:100%'></div></div>1.000</td><td><div class='bar'><div style='width:100%'></div></div>1.000</td><td><div class='bar'><div style='width:92%'></div></div>0.917</td></tr>
+<tr><td><b>degraded-k1</b> <span class='fail'>GATE FAIL</span><br><small>2026-12-17 19:10:33 · chunk_size=600, k=1, min_score=0.08</small></td><td><div class='bar'><div style='width:100%'></div></div>1.000</td><td><div class='bar'><div style='width:76%'></div></div>0.764</td><td><div class='bar'><div style='width:100%'></div></div>1.000</td><td><div class='bar'><div style='width:100%'></div></div>1.000</td><td><div class='bar'><div style='width:92%'></div></div>0.917</td></tr>
+</table></body></html>

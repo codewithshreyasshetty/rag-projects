@@ -1,0 +1,2 @@
+# No dependencies: the core runs on the Python standard library only.
+# Optional upgrade: sentence-transformers for embeddings, an LLM API for generation.

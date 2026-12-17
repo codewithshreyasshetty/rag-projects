@@ -1,0 +1,2 @@
+# No dependencies: Python standard library only (ast, hashlib, json).
+# Optional upgrades: code embeddings (Voyage/CodeBERT) + FAISS, tree-sitter for multi-language parsing, an LLM for answer synthesis.

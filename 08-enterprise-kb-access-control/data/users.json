@@ -1,0 +1,26 @@
+{
+  "asha": {
+    "role": "employee",
+    "department": "engineering"
+  },
+  "priya": {
+    "role": "hr_manager",
+    "department": "hr"
+  },
+  "rahul": {
+    "role": "finance_analyst",
+    "department": "finance"
+  },
+  "meera": {
+    "role": "legal_counsel",
+    "department": "legal"
+  },
+  "dev": {
+    "role": "employee",
+    "department": "finance"
+  },
+  "admin": {
+    "role": "admin",
+    "department": "general"
+  }
+}

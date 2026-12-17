@@ -1,0 +1,2 @@
+# No dependencies: Python standard library only.
+# Optional upgrades: FastAPI + uvicorn, Redis cache, an LLM provider SDK, OpenTelemetry tracing, Prometheus metrics.

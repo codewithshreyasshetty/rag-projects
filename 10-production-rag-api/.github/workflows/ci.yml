@@ -1,0 +1,15 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test-and-eval-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # No pip install step: the project is standard-library only.
+      - name: Unit + localhost API tests
+        run: python -m unittest discover -s tests -v
+      - name: Eval gate (accuracy / refusal / p95 thresholds)
+        run: python eval/gate.py

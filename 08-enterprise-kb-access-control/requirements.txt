@@ -1,0 +1,2 @@
+# No dependencies: Python standard library only.
+# Optional upgrades: sentence-transformers + Chroma/pgvector (metadata pre-filters), an LLM for generation.

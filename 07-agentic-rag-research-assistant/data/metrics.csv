@@ -1,0 +1,8 @@
+metric,entity,year,value,unit
+revenue,Acme,2024,14.2,USD millions
+revenue,Acme,2025,17.4,USD millions
+headcount,Acme,2024,201,employees
+headcount,Acme,2025,239,employees
+churn,Acme,2025,2.1,percent
+nps,Acme,2025,47,points
+active users,Acme,2025,210,thousand

@@ -1,0 +1,4 @@
+The Pro plan costs 999 rupees per month and includes unlimited projects, priority support, and 100 GB of storage. The Free plan includes 3 projects and 1 GB of storage. Annual billing gives two months free on every paid plan.
+To reset your password, open Settings, choose Security, and click Reset Password; a reset link is emailed and expires in 30 minutes. Two-factor authentication can be enabled with an authenticator app in the same Security page.
+API rate limits are 600 requests per minute on the Pro plan and 60 requests per minute on the Free plan. Exceeding the limit returns HTTP 429 with a Retry-After header.
+Data is backed up every night and backups are retained for 30 days. You can export all workspace data as a ZIP file from Settings, Data, Export. Deleted projects stay in trash for 14 days before permanent deletion.

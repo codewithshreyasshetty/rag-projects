@@ -1,0 +1,3 @@
+# No dependencies: Python standard library only (sqlite3 included).
+# Optional upgrades: an LLM planner/router + synthesis, a real web search API
+# (Bing/Tavily/Serper) replacing the web stub, embeddings + Chroma for docs.

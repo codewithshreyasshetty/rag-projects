@@ -1,0 +1,52 @@
+[
+  {
+    "q": "Where is the webhook signature verified with HMAC?",
+    "expect_file": "shop/payments.py",
+    "expect_symbol": "verify_webhook_signature"
+  },
+  {
+    "q": "How are passwords hashed with PBKDF2 and a salt?",
+    "expect_file": "shop/auth.py",
+    "expect_symbol": "hash_password"
+  },
+  {
+    "q": "What happens when stock is insufficient for a reservation?",
+    "expect_file": "shop/inventory.py",
+    "expect_symbol": "reserve_stock"
+  },
+  {
+    "q": "How is the order total calculated from line items?",
+    "expect_file": "shop/models.py",
+    "expect_symbol": "Order.total_paise"
+  },
+  {
+    "q": "Where does checkout reserve stock and charge the card?",
+    "expect_file": "shop/api.py",
+    "expect_symbol": "checkout"
+  },
+  {
+    "q": "How do I refund a previous charge through the gateway?",
+    "expect_file": "shop/payments.py",
+    "expect_symbol": "refund_charge"
+  },
+  {
+    "q": "Which products are below the reorder threshold?",
+    "expect_file": "shop/inventory.py",
+    "expect_symbol": "low_stock_report"
+  },
+  {
+    "q": "How is an amount in paise formatted as rupees?",
+    "expect_file": "shop/utils.py",
+    "expect_symbol": "format_rupees"
+  },
+  {
+    "q": "How is a session token created for a logged-in user?",
+    "expect_file": "shop/auth.py",
+    "expect_symbol": "create_session_token"
+  },
+  {
+    "q": "What does charge_card do when the gateway declines?",
+    "expect_file": "shop/payments.py",
+    "expect_symbol": "charge_card"
+  }
+]

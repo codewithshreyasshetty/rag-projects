@@ -1,0 +1,2 @@
+# No dependencies: the core runs on the Python standard library only.
+# Optional upgrades: sentence-transformers embeddings, rank-bm25, a cross-encoder reranker.
